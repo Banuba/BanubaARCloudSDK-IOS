@@ -2,7 +2,7 @@
 
 import PackageDescription
 
-let banubaUtilsVersion: Version = "0.55.3-appetize.0"
+let banubaUtilsVersion: Version = "1.55.4"
 
 let package = Package(
   name: "BanubaARCloudSDK",
@@ -21,8 +21,8 @@ let package = Package(
   targets: [
     .binaryTarget(
       name: "BanubaARCloudSDK",
-      url: "https://nexus.banuba.net/repository/ios-frameworks/ios/frameworks/BanubaARCloudSDK/0.55.3-appetize.0/BanubaARCloudSDK-0.55.3-appetize.0.xcframework.zip",
-      checksum: "4efe56596bac61e652a1be3e2a345f5737a665116904f448d71d5321f88744f2"
+      url: "https://nexus.banuba.net/repository/ios-frameworks/ios/frameworks/BanubaARCloudSDK/1.55.4/BanubaARCloudSDK-1.55.4.xcframework.zip",
+      checksum: "4f6a9a82bef5f8a5c285fcee9df87f10bd7a70eff0e48e085361d6102f1df4bb"
     ),
     .target(
       name: "BanubaARCloudSDKTarget",
